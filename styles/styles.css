@@ -1,0 +1,88 @@
+@import url(https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap);
+
+:root {
+    --cor-primaria-: red;
+    --cor-secundaria-: white;
+    --cor-tercearia-: black;
+    --cor-hover-: #211832;
+    --fonte-principal: 'Ubuntu', sans-serif;
+    --fonte-secundaria: 'Montserrat', sans-serif;
+}
+
+* 
+{
+    margin: 0;
+    padding: 0;
+}
+
+.texto__principal
+{
+    font-family: var(--fonte-principal);
+    font-size: 600;
+    color: var(--cor-secundaria-);
+}
+
+.texto__secundario
+{
+    font-family: var(--fonte-principal);
+    font-size: 400;
+    color: var(--cor-secundaria-);
+}
+
+.tamanho__icone
+{
+    max-width: 2rem; 
+    max-height: 2rem;
+}
+
+
+.cabecalho
+{
+    display: flex;
+    background-color: var(--cor-primaria-); 
+    padding: 1% 1% 1% 1%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cabecalho__perfil
+{
+    display: flex; /* Define um container flexível */
+    margin-right: 1rem;
+    max-width: 3rem;
+}
+
+.cabecalho__titulo
+{
+    display: flex; /* Define um container flexível */
+}
+
+.cabecalho__links
+{
+    display: flex; /* Define um container flexível */
+}
+
+.filmes
+{
+    display: flex;
+    padding: 1% 1% 0 1%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.imagem__padrao
+{
+ width: 185px;
+ height: 275px;
+}
+
+.rodape
+{
+    display: flex;
+    background-color: var(--cor-tercearia-); 
+    padding: 2% 1% 2% 1%;
+    align-items: center;
+    justify-content:center;
+}
